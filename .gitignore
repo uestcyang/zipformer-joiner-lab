@@ -8,3 +8,9 @@
 !evaluate.py
 !test_joiner.py
 !EXPERIMENTS.md
+!stream_vocab/
+!stream_vocab/README.md
+!stream_vocab/StreamVocabulary.kt
+!stream_vocab/StreamVocabularyTest.kt
+!stream_vocab/correction_learner.dart
+!stream_vocab/correction_learner_test.dart

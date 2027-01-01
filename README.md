@@ -6,6 +6,12 @@ Edit a streaming speech recognizer when it keeps adding a suffix to a short name
 
 [Experiment notes and limits](EXPERIMENTS.md) · [MIT license](LICENSE)
 
+## Add words without retraining
+
+[Dynamic vocabulary for streaming ASR](stream_vocab/) shows how to favor new terms on the next recording, normalize spelled initials and learn from corrections. Run the Kotlin and Dart examples independently. No microphone, Android SDK or downloaded weights are required for the examples.
+
+中文用法见[动态听写词表](stream_vocab/)。词表在录音开始时生效。你可以先测试热词偏置，遇到长期稳定的误识别再评估下方的权重编辑。
+
 ## What changes
 
 The joiner combines an acoustic vector e with a decoder context d. For each frame the added branch computes
