@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!requirements.txt
+!joiner_edit.py
+!collect_frames.py
+!evaluate.py
+!test_joiner.py
+!EXPERIMENTS.md
